@@ -1,0 +1,9 @@
+{
+ "id": "test-t1-statement",
+ "stamp": "a51e4c063b742fdcd10174ab97330a3163d8829c",
+ "kind": "text_image",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {}
+}
