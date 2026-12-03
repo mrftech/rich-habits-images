@@ -1,0 +1,45 @@
+name: render images
+on:
+  push:
+    paths: ['specs/**', 'code/**', 'render.py', '.github/workflows/render.yml']
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-render every recipe (1 = yes)'
+        default: '0'
+permissions:
+  contents: write
+concurrency:
+  group: render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: System packages (same as the approved renders)
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin fonts-inter fontconfig
+      - name: Python packages
+        run: pip install pillow==13.0.0 numpy==2.5.3 fonttools brotli
+      - name: Pen library and handwriting font
+        run: |
+          cd code/hand && npm ci
+          mkdir -p ~/.fonts
+          python -c "from fontTools.ttLib import TTFont; import os; f=TTFont('node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2'); f.flavor=None; f.save(os.path.expanduser('~/.fonts/Caveat-Bold.ttf'))"
+          fc-cache -f
+      - name: Render
+        env:
+          FORCE: ${{ github.event.inputs.force }}
+        run: python render.py
+      - name: Save images
+        run: |
+          git config user.name "rh-render-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out
+          git diff --cached --quiet || (git commit -m "Render images" && git pull --rebase && git push)
