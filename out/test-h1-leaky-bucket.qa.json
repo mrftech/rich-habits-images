@@ -1,0 +1,39 @@
+{
+ "id": "test-h1-leaky-bucket",
+ "stamp": "cba4e888ca30589af112c0145cad45a905a8d8fb",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   137,
+   434,
+   138,
+   296
+  ],
+  "collision": [],
+  "fill": 0.88,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.499,
+  "sides": 1.17,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 7,
+  "label_size": [],
+  "label_count": {
+   "labels": 2,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}
