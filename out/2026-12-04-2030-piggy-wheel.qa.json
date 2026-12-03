@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-04-2030-piggy-wheel",
+ "stamp": "c116d12417378b06b345beed8d655083e45fe8e1",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   271,
+   453,
+   273,
+   298
+  ],
+  "collision": [],
+  "fill": 0.76,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.503,
+  "sides": 1.31,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.997,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 4,
+  "label_size": [],
+  "label_count": {
+   "labels": 0,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

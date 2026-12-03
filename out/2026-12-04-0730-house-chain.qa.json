@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-04-0730-house-chain",
+ "stamp": "c56095e6e64fa0024a249bd4a5594bdf031d5a9d",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   167,
+   485,
+   148,
+   310
+  ],
+  "collision": [],
+  "fill": 0.83,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.435,
+  "sides": 2.43,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 8,
+  "label_size": [],
+  "label_count": {
+   "labels": 1,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

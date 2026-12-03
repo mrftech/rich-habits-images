@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-04-1215-match-coins",
+ "stamp": "60303f04193fecd54d632ddba416665f4379dd19",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   200,
+   619,
+   176,
+   314
+  ],
+  "collision": [],
+  "fill": 0.77,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.535,
+  "sides": 0.9,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 6,
+  "label_size": [],
+  "label_count": {
+   "labels": 5,
+   "numbers": 2,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

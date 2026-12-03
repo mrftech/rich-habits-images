@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-04-1515-broke-tuesday",
+ "stamp": "b2cea4621709e70296052da449b3a9c5e1adf2f8",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   157,
+   495,
+   148,
+   290
+  ],
+  "collision": [],
+  "fill": 0.84,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.514,
+  "sides": 1.12,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 6,
+  "label_size": [],
+  "label_count": {
+   "labels": 1,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}
