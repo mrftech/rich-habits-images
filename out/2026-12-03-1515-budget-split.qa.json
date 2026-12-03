@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-03-1515-budget-split",
+ "stamp": "3bbdf7a7e8b65eecf286cf707c89bea01ce8bff9",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   106,
+   520,
+   107,
+   441
+  ],
+  "collision": [],
+  "fill": 0.94,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.491,
+  "sides": 1.16,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 5,
+  "label_size": [],
+  "label_count": {
+   "labels": 6,
+   "numbers": 3,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

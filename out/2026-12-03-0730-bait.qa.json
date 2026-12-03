@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-03-0730-bait",
+ "stamp": "0bc9b0cfa4a58147282ae9980d91a440fa5cec55",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   107,
+   399,
+   86,
+   261
+  ],
+  "collision": [],
+  "fill": 0.96,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.511,
+  "sides": 1.01,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 7,
+  "label_size": [],
+  "label_count": {
+   "labels": 0,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}
