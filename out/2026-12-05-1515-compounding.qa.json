@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-05-1515-compounding",
+ "stamp": "93d3b41ae27cff35ef65a2d7d278951becfaef47",
+ "kind": "text_image_fallback",
+ "renders": 2,
+ "pass": false,
+ "failed": [
+  "balance",
+  "sides"
+ ],
+ "checks": {
+  "margins": [
+   174,
+   455,
+   151,
+   410
+  ],
+  "collision": [],
+  "fill": 0.82,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.61,
+  "sides": 0.43,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.999,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 5,
+  "label_size": [],
+  "label_count": {
+   "labels": 4,
+   "numbers": 2,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

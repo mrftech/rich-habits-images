@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-05-2030-signpost",
+ "stamp": "617edc8f136e02278cf66bad4136ec7ac6ebeef4",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   165,
+   517,
+   166,
+   294
+  ],
+  "collision": [],
+  "fill": 0.81,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.504,
+  "sides": 1.45,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 5,
+  "label_size": [],
+  "label_count": {
+   "labels": 2,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

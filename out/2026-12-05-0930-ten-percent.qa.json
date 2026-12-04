@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-05-0930-ten-percent",
+ "stamp": "a80d30f972954114421c47139868463ed79a27c9",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   185,
+   430,
+   186,
+   211
+  ],
+  "collision": [],
+  "fill": 0.92,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.5,
+  "sides": 1.08,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.999,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 7,
+  "label_size": [],
+  "label_count": {
+   "labels": 0,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

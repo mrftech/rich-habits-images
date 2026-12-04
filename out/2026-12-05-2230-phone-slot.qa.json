@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-05-2230-phone-slot",
+ "stamp": "e2b8e46c9c61c48a86a332ec897f473fd3758a4a",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   315,
+   465,
+   230,
+   287
+  ],
+  "collision": [],
+  "fill": 0.76,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.493,
+  "sides": 1.15,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.996,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 7,
+  "label_size": [],
+  "label_count": {
+   "labels": 1,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

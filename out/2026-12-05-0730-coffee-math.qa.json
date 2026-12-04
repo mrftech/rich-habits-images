@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-05-0730-coffee-math",
+ "stamp": "86f733ec1af17a3b35b0a2ea4d3e4c35b794bc0a",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   138,
+   436,
+   171,
+   329
+  ],
+  "collision": [],
+  "fill": 0.84,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.314,
+  "sides": 9.19,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 6,
+  "label_size": [],
+  "label_count": {
+   "labels": 3,
+   "numbers": 3,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}
