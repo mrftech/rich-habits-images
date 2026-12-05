@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-06-1515-holiday-fund-coins",
+ "stamp": "7718c1337105b6e85ac9770ad2eca0eb62e78785",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   195,
+   558,
+   193,
+   316
+  ],
+  "collision": [],
+  "fill": 0.75,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.646,
+  "sides": 0.44,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.998,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 7,
+  "label_size": [],
+  "label_count": {
+   "labels": 4,
+   "numbers": 2,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

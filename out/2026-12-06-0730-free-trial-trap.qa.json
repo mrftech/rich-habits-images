@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-06-0730-free-trial-trap",
+ "stamp": "9cb4ad98dcb5bfb8e30fbc0967c5e2eba1b4d40f",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   137,
+   466,
+   138,
+   334
+  ],
+  "collision": [],
+  "fill": 0.88,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.52,
+  "sides": 0.96,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.996,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 7,
+  "label_size": [],
+  "label_count": {
+   "labels": 1,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}

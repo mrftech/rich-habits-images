@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-06-2030-cash-ice-cube",
+ "stamp": "c5b161ce66bf603f6e41170790349d8693187f78",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   147,
+   486,
+   148,
+   290
+  ],
+  "collision": [],
+  "fill": 0.85,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.516,
+  "sides": 0.96,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.997,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 6,
+  "label_size": [],
+  "label_count": {
+   "labels": 0,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}
