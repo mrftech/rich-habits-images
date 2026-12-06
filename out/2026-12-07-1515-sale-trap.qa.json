@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-07-1515-sale-trap",
+ "stamp": "ec3740b39315589a9cb84eea5b4c1536af936589",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
+ "checks": {
+  "margins": [
+   147,
+   397,
+   148,
+   294
+  ],
+  "collision": [],
+  "fill": 0.86,
+  "labels": 0,
+  "label_clear": [],
+  "labels_inside": 0,
+  "balance": 0.529,
+  "sides": 0.77,
+  "legibility": 20.2,
+  "contrast": 11.26,
+  "palette": 0.996,
+  "debris": 0,
+  "headline_fit": 0,
+  "words": 5,
+  "label_size": [],
+  "label_count": {
+   "labels": 1,
+   "numbers": 0,
+   "too_long": []
+  },
+  "label_gap": [],
+  "align_center": [],
+  "ground": [],
+  "even_gaps": []
+ }
+}
