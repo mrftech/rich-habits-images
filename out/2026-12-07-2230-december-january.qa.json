@@ -1,12 +1,10 @@
 {
  "id": "2026-12-07-2230-december-january",
- "stamp": "05b14d59f333c2b1986ebc4dbd1b06bf30d49525",
- "kind": "text_image_fallback",
- "renders": 5,
- "pass": false,
- "failed": [
-  "debris"
- ],
+ "stamp": "9f54bcf4d5f1657a7368f1ee520697fc005bc282",
+ "kind": "illustrated",
+ "renders": 1,
+ "pass": true,
+ "failed": [],
  "checks": {
   "margins": [
    107,
@@ -24,7 +22,7 @@
   "legibility": 20.2,
   "contrast": 11.26,
   "palette": 0.997,
-  "debris": 1,
+  "debris": 0,
   "headline_fit": 0,
   "words": 4,
   "label_size": [],
