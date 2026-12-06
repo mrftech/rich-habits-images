@@ -9,7 +9,8 @@ Templates (wrap *word* in asterisks for the single gold accent):
   note       text (<= ~25 words)                 plain white personal note
   question   question (<= ~12 words), a, b       two short options
   hook       text (<= ~10 words)                 story hook; story lives in the caption
-Optional: theme navy|cream (statement, number, hook).
+  list       title, items (4-7 short lines), takeaway   list card (pending owner approval of the design)
+Optional: theme navy|cream (statement, number, hook); list: cream (default)|white|navy.
 """
 import json, os, re, sys
 from PIL import Image, ImageDraw, ImageFont
@@ -137,7 +138,32 @@ def T_hook(s):
     d.rectangle((M, y, M + 120, y + 10), fill=hcol)
     brand_mark(d, th); return im
 
-T = dict(statement=T_statement, number=T_number, contrast=T_contrast, note=T_note, question=T_question, hook=T_hook)
+def T_list(s):
+    """List card (owner-requested 2026-12-06, PENDING DESIGN APPROVAL): title + 4-7 short items + one bold takeaway.
+    theme cream (default) | white | navy. Items are centred one-liners; *word* in the takeaway gets the accent."""
+    th = s.get('theme', 'cream'); im, d = canvas(th)
+    col = '#FFFFFF' if th == 'navy' else INK; hcol = GOLD if th == 'navy' else '#A86F00'
+    soft = '#C9D1EE' if th == 'navy' else '#2E3A66'
+    if th == 'white':
+        d.rounded_rectangle((40, 40, W - 40, H - 40), radius=36, outline='#E3E1DA', width=4)
+    items = s['items'][:7]; tw = W - 2 * M
+    ft, lt = fit(s['title'].upper(), 'black', tw, 74, 50, 2)
+    fk, lk = fit(s['takeaway'], 'xb', tw, 50, 38, 3)
+    size = 52
+    while size > 36:
+        fi = F('m', size); li = [wrap(t, fi, tw) for t in items]
+        hgt = block_h(ft, lt, 1.12) + int(ft.size * 0.35) + 52 + sum(block_h(fi, b, 1.25) for b in li) + 60 + block_h(fk, lk, 1.2)
+        if hgt <= H - 2 * M - 150 and all(len(b) <= 2 for b in li): break
+        size -= 2
+    y = (H - 110 - hgt) // 2
+    y = draw_lines(d, ft, lt, M, y, col, col, 1.12, align='center', width=tw)
+    y += int(ft.size * 0.35); d.rounded_rectangle((W // 2 - 50, y, W // 2 + 50, y + 8), radius=4, fill=hcol); y += 44
+    for b in li: y = draw_lines(d, fi, b, M, y, soft, soft, 1.25, align='center', width=tw)
+    y += 60
+    draw_lines(d, fk, lk, M, y, col, hcol, 1.2, align='center', width=tw)
+    brand_mark(d, th); return im
+
+T = dict(list=T_list, statement=T_statement, number=T_number, contrast=T_contrast, note=T_note, question=T_question, hook=T_hook)
 
 def render(spec, outdir):
     im = T[spec['template']](spec); p = os.path.join(outdir, spec['id'] + '.png')
